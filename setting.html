@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Settings</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <a href="Admin.html" class="back-btn">⬅ Back</a>
+    <div class="sidebar">
+
+<div class="logo">
+<img src="logo.png" alt="Logo">
+<h2>HealthSphere</h2>
+</div>
+
+<ul class="menu">
+
+<li><a href="Admin.html">🏠 Dashboard</a></li>
+
+<li><a href="Admin-profile.html">👤 My Profile</a></li>
+
+<li><a href="Patients.html">👥 Patients</a></li>
+
+<li><a href="Doctor.html">👨‍⚕️ Doctors</a></li>
+
+<li><a href="appointments.html">📅 Appointments</a></li>
+
+<li><a href="billing.html">💳 Billing</a></li>
+
+<li><a href="report.html">📊 Reports</a></li>
+
+<li><a href="setting.html">⚙️ Settings</a></li>
+
+<li><a href="Admin.html">🚪 Logout</a></li>
+
+</ul>
+
+</div>
+
+<div class="container">
+
+<h1>⚙️ Admin Settings</h1>
+
+<label>Admin Name</label>
+<input type="text" value="Ankita Parichha">
+
+<label>Email</label>
+<input type="email" value="admin@healthsphere.com">
+
+<label>Phone Number</label>
+<input type="text" value="9876543210">
+
+<label>Current Password</label>
+<input type="password">
+
+<label>New Password</label>
+<input type="password">
+
+<label>Confirm Password</label>
+<input type="password">
+
+<label>Notifications</label>
+
+<select>
+<option>Enabled</option>
+<option>Disabled</option>
+</select>
+
+<button onclick="saveSettings()">
+💾 Save Settings
+</button>
+
+</div>
+
+<script>
+
+function saveSettings(){
+alert("✅ Settings Saved Successfully!");
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Profile - HealthSphere</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f4f7fc;
+padding:30px;
+}
+
+/* Header */
+
+.profile-header{
+background:linear-gradient(135deg,#5B3FC4,#22C069);
+padding:30px;
+border-radius:25px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+box-shadow:0 10px 30px rgba(91,63,196,.2);
+}
+
+.profile-left{
+display:flex;
+align-items:center;
+gap:20px;
+}
+
+.profile-img{
+width:120px;
+height:120px;
+border-radius:50%;
+background:white;
+color:#5B3FC4;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:50px;
+font-weight:bold;
+}
+
+.status{
+background:white;
+color:#22C069;
+padding:10px 20px;
+border-radius:30px;
+font-weight:600;
+}
+
+/* Cards */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+margin-top:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h3{
+color:#777;
+font-size:14px;
+}
+
+.card h1{
+color:#5B3FC4;
+margin-top:10px;
+}
+
+/* Info Card */
+
+.info-card{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+margin-top:25px;
+}
+
+.info-card h2{
+color:#5B3FC4;
+margin-bottom:20px;
+}
+
+.info-card label{
+display:block;
+margin-top:15px;
+margin-bottom:5px;
+font-weight:600;
+}
+
+.info-card input{
+width:100%;
+padding:12px;
+border:1px solid #ddd;
+border-radius:10px;
+}
+
+.buttons{
+margin-top:20px;
+display:flex;
+gap:15px;
+}
+
+.btn{
+background:linear-gradient(135deg,#5B3FC4,#22C069);
+color:white;
+border:none;
+padding:14px 25px;
+border-radius:10px;
+cursor:pointer;
+font-weight:600;
+}
+
+.save-btn{
+display:none;
+}
+
+@media(max-width:900px){
+
+.cards{
+grid-template-columns:repeat(2,1fr);
+}
+
+.profile-header{
+flex-direction:column;
+gap:20px;
+text-align:center;
+}
+}
+
+@media(max-width:600px){
+
+.cards{
+grid-template-columns:1fr;
+}
+
+.profile-left{
+flex-direction:column;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Profile Header -->
+
+<div class="profile-header">
+
+<div class="profile-left">
+
+<div class="profile-img">
+A
+</div>
+
+<div>
+<h1>Ankita Parichha</h1>
+<p>System Administrator</p>
+<p>Admin ID : ADM1025</p>
+</div>
+
+</div>
+
+<div class="status">
+🟢 Active
+</div>
+
+</div>
+
+<!-- Statistics -->
+
+<div class="cards">
+
+<div class="card">
+<h3>Total Patients</h3>
+<h1>5240</h1>
+</div>
+
+<div class="card">
+<h3>Total Doctors</h3>
+<h1>120</h1>
+</div>
+
+<div class="card">
+<h3>Appointments</h3>
+<h1>350</h1>
+</div>
+
+<div class="card">
+<h3>Revenue</h3>
+<h1>₹12L</h1>
+</div>
+
+</div>
+
+<!-- Personal Information -->
+
+<div class="info-card">
+
+<h2>👤 Personal Information</h2>
+
+<label>Full Name</label>
+<input type="text" id="name" value="Ankita Parichha" readonly>
+
+<label>Email</label>
+<input type="email" id="email" value="admin@healthsphere.com" readonly>
+
+<label>Phone</label>
+<input type="text" id="phone" value="+91 9876543210" readonly>
+
+<label>Address</label>
+<input type="text" id="address" value="Bhubaneswar, Odisha" readonly>
+
+<div class="buttons">
+
+<button class="btn" onclick="editProfile()">
+✏️ Edit Profile
+</button>
+
+<button class="btn save-btn"
+id="saveBtn"
+onclick="saveProfile()">
+💾 Save Changes
+</button>
+
+</div>
+
+</div>
+
+<!-- Professional Information -->
+
+<div class="info-card">
+
+<h2>💼 Professional Information</h2>
+
+<p><strong>Role:</strong> Administrator</p>
+<p><strong>Department:</strong> Management</p>
+<p><strong>Experience:</strong> 5 Years</p>
+
+</div>
+
+<script>
+
+function editProfile(){
+
+document.getElementById("name").readOnly=false;
+document.getElementById("email").readOnly=false;
+document.getElementById("phone").readOnly=false;
+document.getElementById("address").readOnly=false;
+
+document.getElementById("saveBtn").style.display="inline-block";
+}
+
+function saveProfile(){
+
+alert("✅ Profile Updated Successfully!");
+
+document.getElementById("name").readOnly=true;
+document.getElementById("email").readOnly=true;
+document.getElementById("phone").readOnly=true;
+document.getElementById("address").readOnly=true;
+
+document.getElementById("saveBtn").style.display="none";
+}
+
+</script>
+
+</body>
+</html>

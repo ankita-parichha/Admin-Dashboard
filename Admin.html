@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HealthSphere Admin Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+<div class="logo">
+<img src="logo.png" alt="HealthSphere Logo">
+<h2>HealthSphere</h2>
+</div>
+
+<ul class="menu">
+
+<li>
+<a href="Admin.html" class="active">
+🏠 Dashboard
+</a>
+</li>
+
+<li>
+<a href="Admin-profile.html">
+👤 My Profile
+</a>
+</li>
+
+<li>
+<a href="Patients.html">
+👥 Patients
+</a>
+</li>
+
+<li>
+<a href="Doctor.html">
+👨‍⚕️ Doctors
+</a>
+</li>
+
+<li>
+<a href="appointments.html">
+📅 Appointments
+</a>
+</li>
+
+<li>
+<a href="billing.html">
+💳 Billing
+</a>
+</li>
+
+<li>
+<a href="report.html">
+📊 Reports
+</a>
+</li>
+
+<li>
+<a href="setting.html">
+⚙️ Settings
+</a>
+</li>
+
+<li>
+<a href="Admin.html">
+🚪 Logout
+</a>
+</li>
+
+</ul>
+
+</div>
+
+<!-- Main Content -->
+
+<div class="main">
+
+<div class="navbar">
+<h1>🏥 HealthSphere Admin Dashboard</h1>
+</div>
+
+<!-- Dashboard Cards -->
+
+<div class="cards">
+
+<div class="card">
+<h3>Total Patients</h3>
+<h1>5240</h1>
+</div>
+
+<div class="card">
+<h3>Total Doctors</h3>
+<h1>120</h1>
+</div>
+
+<div class="card">
+<h3>Appointments</h3>
+<h1>350</h1>
+</div>
+
+<div class="card">
+<h3>Revenue</h3>
+<h1>₹12L</h1>
+</div>
+
+</div>
+
+<!-- Quick Actions -->
+
+<div class="actions">
+
+<button class="action-btn"
+onclick="window.location.href='add-patient.html'">
+➕ Add Patient
+</button>
+
+<button class="action-btn"
+onclick="window.location.href='add-doctor.html'">
+👨‍⚕️ Add Doctor
+</button>
+
+<button class="action-btn"
+onclick="window.location.href='add-appointment.html'">
+📅 Appointment
+</button>
+
+<button class="action-btn"
+onclick="window.location.href='generate-bill.html'">
+💳 Generate Bill
+</button>
+
+</div>
+
+<!-- Recent Appointments -->
+
+<div class="table-card">
+
+<h2>Recent Appointments</h2>
+
+<table>
+
+<tr>
+<th>Patient</th>
+<th>Doctor</th>
+<th>Date</th>
+<th>Status</th>
+</tr>
+
+<tr>
+<td>Rahul Kumar</td>
+<td>Dr Sharma</td>
+<td>15 Jun 2026</td>
+<td>Completed</td>
+</tr>
+
+<tr>
+<td>Priya Das</td>
+<td>Dr Rao</td>
+<td>16 Jun 2026</td>
+<td>Pending</td>
+</tr>
+
+<tr>
+<td>Amit Das</td>
+<td>Dr Patel</td>
+<td>17 Jun 2026</td>
+<td>Confirmed</td>
+</tr>
+
+</table>
+
+</div>
+
+<!-- Notifications -->
+
+<div class="table-card">
+
+<h2>🔔 Notifications</h2>
+
+<p>New patient registered.</p>
+<p>5 appointments scheduled today.</p>
+<p>Monthly report generated.</p>
+
+</div>
+
+</div>
+
+</body>
+</html>
